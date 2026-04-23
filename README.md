@@ -1,16 +1,22 @@
-## Hi there 👋
+#include <stdio.h>
 
-<!--
-**Eiraku1011/Eiraku1011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+int main(void) {
+    printf("私の名前は X です\n");
+	printf("私の歳は\n");
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    int age = 15;
+    printf("%d\n", age);
+
+	printf("私の好きなものは\n");
+
+    char favorite1[16] = "ゲーム";
+    char favorite2[16] = "ドット絵";
+    char favorite3[16] = "アニメ";
+    
+    printf("%s\n", favorite1);
+    printf("%s\n", favorite2);
+    printf("%s\n", favorite3);
+
+    return 0;
+}
